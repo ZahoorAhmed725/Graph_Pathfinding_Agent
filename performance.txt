@@ -1,0 +1,8 @@
+Graph Pathfinding Agent — Performance Report
+================================================
+Maze dimensions: 10 x 10
+Start: (0, 0)
+Goal: (9, 9)
+
+Dijkstra: path length=18, visited nodes=70, runtime=0.00031973 seconds
+A*: path length=18, visited nodes=70, runtime=0.00109192 seconds
